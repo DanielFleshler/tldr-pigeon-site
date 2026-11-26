@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TL;DR Pigeon — Privacy Policy</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;color:#222}h2{margin-top:2em}</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p>Last updated: November 26, 2026</p>
+
+<p>TL;DR Pigeon is a personal tool used by a single person (the owner) on their own Gmail account. It has no other users.</p>
+
+<h2>Data accessed</h2>
+<p>With the owner's permission (Google OAuth scope <code>gmail.modify</code>), the tool reads messages in the owner's inbox: sender, subject, date and message text.</p>
+
+<h2>How it is used</h2>
+<ul>
+<li>To classify each message and apply a label, archive it, or move it to Trash.</li>
+<li>To send the owner a one-line summary of messages that need attention, via the owner's Telegram bot.</li>
+</ul>
+<p>The tool never sends, forwards, or replies to email, and never permanently deletes messages.</p>
+
+<h2>Processing and storage</h2>
+<ul>
+<li>Message content is sent to the Anthropic Claude API for classification only. It is not stored by the tool.</li>
+<li>The tool stores, in the owner's Google Cloud project, short summaries, subjects and sender addresses of messages it surfaced, kept up to 30 days.</li>
+<li>Access credentials are stored encrypted in Google Cloud Secret Manager.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>Data is not sold, shared, or used for advertising. It is not transferred to anyone other than the services listed above, which process it on the owner's behalf.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<h2>Revoking access</h2>
+<p>Access can be revoked at any time at https://myaccount.google.com/permissions.</p>
+</body>
+</html>
